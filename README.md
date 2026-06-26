@@ -9,9 +9,9 @@ Format it like this in the README (replace the placeholder with your real URL
 once you have it):
 
 ```
-Live URL:  https://<your-project-name>.vercel.app
-POST:      https://<your-project-name>.vercel.app/analyze-ticket
-GET:       https://<your-project-name>.vercel.app/health
+Live URL:  https://queuestorm-investigator-hackathon.vercel.app/
+POST:      https://queuestorm-investigator-hackathon.vercel.app/analyze-ticket
+GET:       https://queuestorm-investigator-hackathon.vercel.app/health
 ```
 
 If you later add a custom domain, just swap the host in the block above
